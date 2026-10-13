@@ -77,3 +77,10 @@ Port : 443
 Password : "free"
 Secure : true
 ```
+### Hosted by @ [Nazha](https://github.com/knownasrazi/nazha-free-lavalink)
+```bash
+Host : lavalink.nazha.online
+Port : 443
+Password : "nazhafreelava"
+Secure : true
+```
